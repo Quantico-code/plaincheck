@@ -93,8 +93,8 @@ No upstream code is copied into this repo.
 3. If Ollama is running and the model is installed, the text goes to
    `/api/generate` with a prompt that asks for short sentences and the active
    voice. A `<think>` block from a reasoning model is removed from the answer.
-4. If Ollama is missing, the tool prints one note line and stops. It never
-   crashes and never waits on a model that is not installed.
+4. If Ollama is missing, the tool prints one note line and continues with the
+   rules. It never crashes and never waits on a model that is not installed.
 
 ## Limits
 
